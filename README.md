@@ -53,7 +53,7 @@ Change `SETUP_AP_PASSWORD` in the sketch before giving devices to other people.
 ## Server
 
 The upload endpoint is `POST /upload` (multipart form with `file` and `device_id`). It returns JSON with `status`, `total_detections`, and `top_detection`.
-
+Website :https://birdnet-cloud-dashboard.vercel.app/
 ## Status
 
 | Part | State |
